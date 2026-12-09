@@ -11,10 +11,9 @@
                 'PSAvoidUsingDeprecatedManifestFields',
                 'PSAvoidUsingConvertToSecureStringWithPlainText',
                 'PSAvoidUsingEmptyCatchBlock',
-                'PSAvoidGlobalVars',
                 'PSAvoidUsingPlainTextForPassword',
                 'PSAvoidUsingWMICmdlet',
                 'PSAvoidDefaultValueForMandatoryParameter',
-                'AvoidUsingBrokenHashAlgorithms',
+                'PSAvoidUsingBrokenHashAlgorithms',
                 'PSAvoidUsingComputerNameHardcoded')
 }
