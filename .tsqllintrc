@@ -27,6 +27,7 @@
     "set-variable": "off",
     "update-where": "off",
     "upper-lower": "error",
-    "unicode-string": "off"
+    "unicode-string": "off",
+    "join-keyword": "off"
   }
 }
