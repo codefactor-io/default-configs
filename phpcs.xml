@@ -16,9 +16,6 @@
   <rule ref="Generic.CodeAnalysis.ForLoopShouldBeWhileLoop"/>
   <rule ref="Generic.CodeAnalysis.EmptyStatement"/>
 
-  <!-- https://github.com/squizlabs/PHP_CodeSniffer/pull/1725 -->
-  <rule ref="Generic.CodeAnalysis.AssignmentInCondition"/>
-
   <rule ref="Generic.Strings.UnnecessaryStringConcat">
     <properties>
       <property name="allowMultiline" value="true" />
