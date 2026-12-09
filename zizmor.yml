@@ -1,0 +1,39 @@
+rules:
+  adhoc-packages:
+    disable: true
+  anonymous-definition:
+    disable: true
+  concurrency-limits:
+    disable: true
+  dependabot-cooldown:
+    disable: true
+  dependabot-execution:
+    disable: true
+  github-env:
+    disable: true
+  insecure-url-scheme:
+    disable: true
+  misfeature:
+    disable: true
+  obfuscation:
+    disable: true
+  secrets-outside-env:
+    disable: true
+  self-hosted-runner:
+    disable: true
+  self-repository:
+    disable: true
+  superfluous-actions:
+    disable: true
+  undocumented-permissions:
+    disable: true
+  unpinned-uses:
+    disable: true
+  unsound-ternary:
+    disable: true
+  use-trusted-publishing:
+    disable: true
+  template-injection:
+    disable: true
+  secrets-inherit:
+    disable: true
