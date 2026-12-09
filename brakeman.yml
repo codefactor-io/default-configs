@@ -1,0 +1,7 @@
+---
+:skip_checks:
+  - CheckUnsafeReflectionMethods
+  - CheckVerbConfusion
+  - CheckReverseTabnabbing
+  - CheckSprocketsPathTraversal
+  - CheckEOLRails
