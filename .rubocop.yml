@@ -136,3 +136,10 @@ Security/MarshalLoad:
 
 Security/YAMLLoad:
   Enabled: true
+
+Lint/TodoComment:
+  Enabled: true
+  Keywords:
+    - TODO
+    - FIXME
+    - HACK
