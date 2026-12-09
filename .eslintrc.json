@@ -40,6 +40,8 @@
           {
             "vars": "local",
             "args": "after-used",
+            "argsIgnorePattern": "^_",
+            "caughtErrors": "none",
             "ignoreRestSiblings": false
           }
         ]
@@ -71,6 +73,7 @@
           {
             "vars": "local",
             "args": "after-used",
+            "argsIgnorePattern": "^_",
             "caughtErrors": "none",
             "ignoreRestSiblings": false
           }
@@ -121,6 +124,7 @@
           {
             "vars": "local",
             "args": "after-used",
+            "argsIgnorePattern": "^_",
             "caughtErrors": "none",
             "ignoreRestSiblings": false
           }
