@@ -1,0 +1,8 @@
+[sqruff]
+templater = raw
+sql_file_exts = .sql,.tsql
+large_file_skip_byte_limit = 1000000
+rules = AL04,AL05,AL08,AL09,AL10,AM01,AM07,AM08,AM09,CV05,RF07,ST01,ST02,ST03,ST04,ST08,ST10,ST11,ST12
+
+[sqruff:rules:references.window_alias]
+force_enable = true
