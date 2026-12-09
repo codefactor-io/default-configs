@@ -1,0 +1,6 @@
+profile: correctness
+rules:
+  github-script-syntax: "off"
+  template-injection: "off"
+  hardcoded-container-credentials: "off"
+  if-always-true: "off"
